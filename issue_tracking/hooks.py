@@ -247,3 +247,31 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+test_string = "value"
+
+test_list = ["value"]
+
+test_dict = {
+    "key": "value"
+}
+
+doc_events = {
+    "Issue": {
+        "after_insert": "issue_tracking.events.issue_created",
+        "on_update": "issue_tracking.events.issue_updated"
+    }
+}
+
+schedular_events = {
+    "cron":{
+        "*/5 * * * *": [
+            "issue_tracking.tasks.scheduled_task"
+        ]
+    } 
+}
+
+sounds = [
+    {"name": "ping", "src": "/assets/app/sounds/ping.mp3", "volume": 0.5}
+]
+  
+
